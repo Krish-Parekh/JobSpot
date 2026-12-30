@@ -141,3 +141,8 @@ Make sure to test your changes thoroughly before submitting a pull request. You 
 ## Reporting Bugs
 
 If you find any bugs or issues with the project, please report them by opening a new issue on the GitHub repository.
+
+
+## Author
+
+Built by [Krish Parekh](https://krishparekhdev.com), AI Engineer, Melbourne.
